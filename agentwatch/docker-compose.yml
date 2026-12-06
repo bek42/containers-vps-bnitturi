@@ -42,7 +42,8 @@ services:
       - /opt/agentwatch/quartz/quartz/.quartz-cache:size=256m,uid=1001
     environment:
       AW_STANDBY: "0"                # 1 = up but runs no jobs and no worker (maintenance). 0 = live.
-      AUTO_PUBLISH: "1"              # 0 = hold drafts for manual approval
+      AUTO_VOICE: "0"                # 0 = scheduled runs write scripts only; voice chosen ones with "Make podcast" on the script page
+      AUTO_PUBLISH: "1"              # (used only when AUTO_VOICE=1) 0 = hold drafts for manual approval
       DAILY_BUDGET_USD: "5"          # API-equivalent workload control for the research pipeline. NOT the subscription allowance.
       INTERACTIVE_BUDGET_USD: "4"    # same, for chat and on-demand episodes
       NOTIFY_SUCCESS: "0"            # 1 = email every published episode (default: only failures that need you)
