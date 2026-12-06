@@ -5,7 +5,7 @@
 # CI pins both image lines to tag@digest on every release; do not edit them by hand.
 services:
   agentwatch:
-    image: reg.greatsky.co.uk/agentwatch:v0.3.0@sha256:e48588ccecf66d2f57615a52d8c80529053acd356a0582efd564bd451df07106
+    image: reg.greatsky.co.uk/agentwatch:v0.3.1@sha256:3f3f94af403f5666da8a7d31d6f74454b1e98a914ae7390ebd4ea24f7e7331cf
     container_name: agentwatch
     restart: unless-stopped
     ports:
@@ -25,7 +25,7 @@ services:
     mem_limit: 256m
 
   agentwatch-core:
-    image: reg.greatsky.co.uk/agentwatch-core:v0.3.0@sha256:2338841c0da8adda9c45b361ae81a5b7844f95d661ea2d276d429ec6c7c86016
+    image: reg.greatsky.co.uk/agentwatch-core:v0.3.1@sha256:b8df198a19def60d340bc48d34805b4c3eef2dd9301085fcf42a17637aaa3f62
     container_name: agentwatch-core
     restart: unless-stopped
     user: "1001:1001"
