@@ -6,7 +6,7 @@ Nginx Proxy Manager (NPM) + MariaDB-Aria. The HTTPS frontend for everything on t
 
 | Service (compose) | Container | Image | Purpose |
 |---|---|---|---|
-| `app` | `nginx` | `jc21/nginx-proxy-manager:2.14.0` | Reverse proxy + admin UI |
+| `app` | `nginx` | `jc21/nginx-proxy-manager:2.17.1` | Reverse proxy + admin UI |
 | `db`  | `mariadb` | `jc21/mariadb-aria:10.11.5` | NPM's data store |
 
 **Service name vs container name matters.** Compose commands use the service name (`docker compose logs app`); raw docker uses the container name (`docker logs nginx`).

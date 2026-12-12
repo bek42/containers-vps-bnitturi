@@ -1,6 +1,6 @@
 services:
   registry:
-    image: registry:3.0
+    image: registry:3.1.4
     container_name: registry
     restart: always
     volumes:

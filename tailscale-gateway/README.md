@@ -5,8 +5,8 @@ It is separate from the host's own Tailscale node (`bnitturi`), which it does no
 
 | Service | Container | Image | Purpose |
 |---|---|---|---|
-| `tailscale` | `tailscale-gateway` | `tailscale/tailscale:v1.104.7` | Own node identity, kernel networking, advertised exit node, scoped firewall inside its own namespace |
-| `dns` | `tailscale-gateway-dns` | `adguard/dnsproxy:v0.86.0` | Forwards all DNS to the Cloudflare Gateway location DoH endpoint. No fallback, no published ports |
+| `tailscale` | `tailscale-gateway` | `tailscale/tailscale:v1.106.5` | Own node identity, kernel networking, advertised exit node, scoped firewall inside its own namespace |
+| `dns` | `tailscale-gateway-dns` | `adguard/dnsproxy:v0.87.1` | Forwards all DNS to the Cloudflare Gateway location DoH endpoint. No fallback, no published ports |
 
 Data: `~/container-data/tailscale-gateway/` = `tailscale/` (node state, root-owned, private), `dns-proxy/` (unused: the forwarder is stateless), `secrets/`, `backups/`.
 Secrets: `tailscale-gateway.env` (sops: DoH location URL, host IPv4, optional auth key). This repository is public; never put them anywhere else.

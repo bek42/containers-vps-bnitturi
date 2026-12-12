@@ -8,7 +8,7 @@
 # Secrets and host-specific values come from tailscale-gateway.env (sops) through "make up". Do not run a bare "docker compose up".
 services:
   dns:
-    image: adguard/dnsproxy:v0.86.0
+    image: adguard/dnsproxy:v0.87.1
     container_name: tailscale-gateway-dns
     restart: unless-stopped
     user: "65534:65534"
@@ -39,7 +39,7 @@ services:
       options: {max-size: "5m", max-file: "2"}
 
   tailscale:
-    image: tailscale/tailscale:v1.104.7
+    image: tailscale/tailscale:v1.106.5
     container_name: tailscale-gateway
     hostname: bnitturi-gateway
     restart: unless-stopped

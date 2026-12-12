@@ -6,7 +6,7 @@ Self-hosted Docker registry with web UI and automated tag cleanup. Reachable at 
 
 | Service (compose) | Container | Image | Purpose |
 |---|---|---|---|
-| `registry`    | `registry`    | `registry:3.0`                  | OCI-compliant image registry |
+| `registry`    | `registry`    | `registry:3.1.4`                  | OCI-compliant image registry |
 | `registry-ui` | `registry-ui` | `joxit/docker-registry-ui:main` | Web interface for browsing |
 | `regbot`      | `regbot`      | `regclient/regbot:latest`       | Weekly automated tag cleanup |
 
