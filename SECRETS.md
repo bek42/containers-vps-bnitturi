@@ -43,7 +43,7 @@ Registry uses NPM's Access List for auth — there are no registry-level secrets
 | Stack | Encrypted file | Pattern | Notes |
 |---|---|---|---|
 | nginx | `nginx.env` | sops exec-env | mariadb root + npm-user passwords |
-| infisical | `infisical.env` | sops exec-env | Neon DB URI, encryption + auth keys |
+| infisical | `infisical.env` | sops exec-env | Postgres URI (`sl-db`), encryption + auth keys |
 | gmailit | `simplelogin.env` | sops exec-env | `DB_URI` must be inlined (see Gotchas) |
 | registry | — | (none) | NPM Access List handles auth |
 | tunnel | `cloudflared/<id>.json.age` | plain age | cloudflared tunnel credentials |
